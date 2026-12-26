@@ -93,6 +93,11 @@ Release Date: December 26, 2026
 
 * Tested with the latest WordPress (7.2)
 
+#### 1.2.6
+Release Date: December 26, 2026
+
+* Fixed: Short Description too long (truncated to 150 characters)
+
 #### 1.2.4
 Release Date: December 01, 2020
 

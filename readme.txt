@@ -4,12 +4,12 @@ Donate link:
 Tags: lankaqr, woocommerce, payment, srilanka, payment gateway
 Requires at least: 4.4
 Tested up to: 7.2
-Stable tag: 1.2.5
+Stable tag: 1.2.6
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Payment Gateway for LANKAQR on WooCommerce allows you to accept payments via any QR code base mobile apps to save payment gateway charges in Sri Lanka.
+Payment Gateway for LANKAQR on WooCommerce allows you to accept payments via QR code base mobile apps to save payment gateway charges in Sri Lanka.
 
 
 == Description ==
@@ -109,6 +109,11 @@ If you like Payment Gateway for LANKAQR on WooCommerce, please take a moment to 
 Release Date: December 26, 2026
 
 * Tested with the latest WordPress (7.2)
+
+= 1.2.6 =
+Release Date: December 26, 2026
+
+* Fixed: Short Description too long (truncated to 150 characters)
 
 = 1.2.4 =
 Release Date: December 01, 2020
