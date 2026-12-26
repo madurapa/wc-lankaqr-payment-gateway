@@ -4,7 +4,7 @@ Donate link:
 Tags: lankaqr, woocommerce, payment, srilanka, payment gateway
 Requires at least: 4.4
 Tested up to: 7.2
-Stable tag: 1.2.6
+Stable tag: 1.2.7
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -114,6 +114,11 @@ Release Date: December 26, 2026
 Release Date: December 26, 2026
 
 * Fixed: Short Description too long (truncated to 150 characters)
+
+= 1.2.7 =
+Release Date: December 26, 2026
+
+* Security: capture_payment() no longer marks an unpaid order as paid (paid flag, "Payment has been completed" note and lankaqrwc_after_payment_verify action) based on a client-supplied wc_transaction_id; payment confirmation now only happens via the authenticated push notification
 
 = 1.2.4 =
 Release Date: December 01, 2020

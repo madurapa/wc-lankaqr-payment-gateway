@@ -672,22 +672,12 @@ function lankaqrwc_payment_gateway_init()
 
             // check if it an order
             if (is_a($order, 'WC_Order')) {
-                $order->update_status(apply_filters('lankaqrwc_capture_payment_order_status', $this->payment_status));
-                //set transaction id
-                if (isset($_POST['wc_transaction_id']) && !empty($_POST['wc_transaction_id'])) {
-                    /*update_post_meta($order->get_id(), '_transaction_id', sanitize_text_field($_POST['wc_transaction_id']));*/
-                }
-                // reduce stock level
-                /*wc_reduce_stock_levels($order->get_id());*/
-                // check order if it actually needs payment
-                if (in_array($this->payment_status, apply_filters('lankaqrwc_valid_order_status_for_note', array('pending', 'on-hold')))) {
-                    // set order note
-                    $order->add_order_note(sprintf(__('Payment has been completed. Need to verify against this LANKAQR Reference Number: %s then change the order status.', 'wc-lankaqr-payment-gateway'), sanitize_text_field($_POST['wc_transaction_id'])), false);
-                }
-                // update post meta
-                update_post_meta($order->get_id(), '_lankaqrwc_order_paid', 'yes');
-                // add custom actions
-                do_action('lankaqrwc_after_payment_verify', $order->get_id(), $order);
+                // Payment confirmation happens only through the
+                // authenticated push notification (push_notification()).
+                // A client-supplied wc_transaction_id is not proof of
+                // payment, so do not change the order status, set the
+                // paid flag, add the "payment completed" note, or fire
+                // the lankaqrwc_after_payment_verify action here.
                 // create redirect
                 wp_safe_redirect(apply_filters('lankaqrwc_payment_redirect_url', $this->get_return_url($order), $order));
                 exit;
