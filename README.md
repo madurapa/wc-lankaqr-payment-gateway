@@ -2,10 +2,10 @@
 
 <!-- only:wp -->
 Contributors: maduka
-Tags: lankaqr, woocommerce, payment, srilanka, payment gateway, mobile wallet, mobile wallets, mobile, mobile money, mobile payment, mobile payments, ewallet, lk, ipg, lkr, rs, rupees
+Tags: lankaqr, woocommerce, payment, srilanka, lk
 Requires at least: 4.4
 Tested up to: 7.2
-Stable tag: 1.2.9
+Stable tag: 1.2.10
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -99,6 +99,11 @@ __The plugin isn't working or has a bug?__
 Post detailed information about the issue in the [support forum](https://wordpress.org/support/plugin/wc-lankaqr-payment-gateway) or [GitHub](https://github.com/madurapa/wc-lankaqr-payment-gateway/issues)
 
 ### Changelog
+
+#### 1.2.10
+Release Date: December 26, 2026
+
+* Docs: limited the plugin tags to 5 (WordPress.org rejects more).
 
 #### 1.2.9
 Release Date: December 26, 2026
