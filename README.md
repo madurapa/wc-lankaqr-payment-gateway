@@ -88,6 +88,11 @@ Post detailed information about the issue in the [support forum](https://wordpre
 
 ### Changelog
 
+#### 1.2.5
+Release Date: December 26, 2026
+
+* Tested with the latest WordPress (7.2)
+
 #### 1.2.4
 Release Date: December 01, 2020
 

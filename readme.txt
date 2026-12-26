@@ -4,7 +4,7 @@ Donate link:
 Tags: lankaqr, woocommerce, payment, srilanka, payment gateway
 Requires at least: 4.4
 Tested up to: 7.2
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -104,6 +104,11 @@ Post detailed information about the issue in the [support forum](https://wordpre
 == Changelog ==
 
 If you like Payment Gateway for LANKAQR on WooCommerce, please take a moment to [give a 5-star rating](https://wordpress.org/support/plugin/wc-lankaqr-payment-gateway/reviews/?rate=5#new-post). It helps to keep development and support going strong. Thank you!
+
+= 1.2.5 =
+Release Date: December 26, 2026
+
+* Tested with the latest WordPress (7.2)
 
 = 1.2.4 =
 Release Date: December 01, 2020
