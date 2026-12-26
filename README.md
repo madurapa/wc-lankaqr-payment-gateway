@@ -5,7 +5,7 @@ Contributors: maduka
 Tags: lankaqr, woocommerce, payment, srilanka, lk
 Requires at least: 4.4
 Tested up to: 7.2
-Stable tag: 1.2.12
+Stable tag: 1.2.13
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -104,6 +104,10 @@ Post detailed information about the issue in the [support forum](https://wordpre
 2. LANKAQR payment settings in WooCommerce > Settings > Payments.
 
 ## Changelog
+
+### 1.2.13 - December 26, 2026
+
+* Refactor: generate readme.txt and license.txt on the fly during deploy; stop tracking generated files in Git. Simplified to single deploy workflow using tarosky/wp-readme action.
 
 ### 1.2.12 - December 26, 2026
 
