@@ -1,5 +1,17 @@
 === Payment Gateway for LANKAQR on WooCommerce ===
-**Payment Gateway for LANKAQR on WooCommerce** allows you to accept payments via any QR code base mobile apps to save payment gateway charges in Sri Lanka.
+
+<!-- only:wp -->
+Contributors: maduka
+Tags: lankaqr, woocommerce, payment, srilanka, payment gateway, mobile wallet, mobile wallets, mobile, mobile money, mobile payment, mobile payments, ewallet, lk, ipg, lkr, rs, rupees
+Requires at least: 4.4
+Tested up to: 7.2
+Stable tag: 1.2.8
+Requires PHP: 7.4
+License: GPLv3 or later
+License URI: http://www.gnu.org/licenses/gpl-3.0.html
+<!-- /only:wp -->
+
+LANKAQR Payment Gateway for WooCommerce - accept QR code based payments.
 
 == Description ==
 
