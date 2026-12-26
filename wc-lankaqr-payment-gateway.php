@@ -3,7 +3,7 @@
  * Plugin Name: Payment Gateway for LANKAQR on WooCommerce
  * Plugin URI: https://wordpress.org/plugins/wc-lankaqr-payment-gateway/
  * Description: Accept payments through LANKAQR system which enables Quick Response (QR) code-based payments.
- * Version: 1.2.14
+ * Version: 1.2.15
  * Author: Maduka Jayalath
  * Text Domain: wc-lankaqr-payment-gateway
  * Domain Path: /languages
@@ -33,7 +33,7 @@ if (version_compare(PHP_VERSION, '8.2', '<')) {
 }
 
 $consts = [
-    'LANKAQR_VERSION'  => '1.2.14',
+    'LANKAQR_VERSION'  => '1.2.15',
     'LANKAQR_BASENAME' => plugin_basename(__FILE__),
     'LANKAQR_DIR'      => plugin_dir_url(__FILE__),
 ];
