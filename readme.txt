@@ -86,12 +86,15 @@ __The plugin isn't working or has a bug?__
 
 Post detailed information about the issue in the [support forum](https://wordpress.org/support/plugin/wc-lankaqr-payment-gateway) or [GitHub](https://github.com/madurapa/wc-lankaqr-payment-gateway/issues)
 
-= Changelog =
+ 1.2.8 
+Release Date: December 26, 2026
+
+* Docs: changelog entries are now listed newest-first (this release carries the corrected ordering of the 1.2.7 entry).
 
  1.2.7 
 Release Date: December 26, 2026
 
-* Security: capture_payment() no longer marks an unpaid order as paid (paid flag, "Payment has been completed" note and lankaqrwc_after_payment_verify action) based on a client-supplied wc_transaction_id; payment confirmation now only happens via the authenticated push notification
+* Security: capture_payment() no longer marks an unpaid order as paid (paid flag, "Payment has been completed" note and lankaqrwc_after_payment_verify action) based on a client-submitted wc_transaction_id; payment confirmation now only happens via the authenticated push notification
 
  1.2.6 
 Release Date: December 26, 2026
@@ -243,3 +246,5 @@ Release Date: July 3, 2020
 Release Date: June 30, 2020
 
 * Initial release.
+
+= Changelog =
