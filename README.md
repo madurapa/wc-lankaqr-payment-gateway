@@ -93,15 +93,15 @@ Release Date: December 26, 2026
 
 * Security: capture_payment() no longer marks an unpaid order as paid (paid flag, "Payment has been completed" note and lankaqrwc_after_payment_verify action) based on a client-supplied wc_transaction_id; payment confirmation now only happens via the authenticated push notification
 
-#### 1.2.5
-Release Date: December 26, 2026
-
-* Tested with the latest WordPress (7.2)
-
 #### 1.2.6
 Release Date: December 26, 2026
 
 * Fixed: Short Description too long (truncated to 150 characters)
+
+#### 1.2.5
+Release Date: December 26, 2026
+
+* Tested with the latest WordPress (7.2)
 
 #### 1.2.4
 Release Date: December 01, 2020
@@ -165,7 +165,6 @@ Release Date: September 5, 2020
 * Fixed: 404 not found issue and other permaalinks issues.
 * WC Compatibility upto v4.2.
 
-
 #### 1.1.3 
 Release Date: September 5, 2020
 
@@ -211,7 +210,6 @@ Release Date: August 3, 2020
 
 * NEW: Added languages support
 
-
 #### 1.0.5 
 Release Date: July 22, 2020
 
@@ -240,7 +238,6 @@ Release Date: July 3, 2020
 
 * Fixed: Some CSS Errors.
 * Tested upto WordPress v5.4 and WooCommerce v4.0.
-
 
 #### 1.0.0 
 Release Date: June 30, 2020
