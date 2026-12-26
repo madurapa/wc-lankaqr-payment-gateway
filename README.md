@@ -95,6 +95,7 @@ Release Date: December 26, 2026
 Release Date: December 26, 2026
 
 * Security: capture_payment() no longer marks an unpaid order as paid (paid flag, "Payment has been completed" note and lankaqrwc_after_payment_verify action) based on a client-submitted wc_transaction_id; payment confirmation now only happens via the authenticated push notification
+* Credit: security report and PoC by Restu Zuhur (zuhurrestu@gmail.com)
 
 #### 1.2.6
 Release Date: December 26, 2026
