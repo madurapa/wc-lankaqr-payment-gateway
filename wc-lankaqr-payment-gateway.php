@@ -8,7 +8,7 @@
  * Text Domain: wc-lankaqr-payment-gateway
  * Domain Path: /languages
  * WC requires at least: 3.1
- * WC tested up to: 4.4
+ * WC tested up to: 7.2
  *
  *
  * @category WooCommerce

@@ -1,11 +1,11 @@
 === Payment Gateway for LANKAQR on WooCommerce ===
 Contributors: maduka
 Donate link:
-Tags: lankaqr, woocommerce, payment, srilanka, payment gateway, mobile wallet, mobile wallets, mobile, mobile money, mobile payment, mobile payments, ewallet, lk, ipg, lkr, rs, rupees,
+Tags: lankaqr, woocommerce, payment, srilanka, payment gateway
 Requires at least: 4.4
-Tested up to: 5.5.1
-Stable tag: 1.0.5
-Requires PHP: 5.6
+Tested up to: 7.2
+Stable tag: 1.2.4
+Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
