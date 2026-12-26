@@ -6,7 +6,7 @@ Tags: lankaqr, woocommerce, payment, srilanka, lk
 Requires at least: 4.4
 Tested up to: 7.2
 Stable tag: 1.2.13
-Requires PHP: 7.4
+Requires PHP: 8.2
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 <!-- /only:wp -->
@@ -105,11 +105,11 @@ Post detailed information about the issue in the [support forum](https://wordpre
 
 ## Changelog
 
+### 1.2.14 - December 26, 2026
+
+* Refactor: PHP 8.2 compatibility, modern WooCommerce API syntax, typed properties, security hardening (nonce verification, input sanitization, output escaping), replaced deprecated `woocommerce_api_*` patterns, replaced `update_post_meta` with `$order->update_meta_data()` + `save()`, replaced `rand()` with `random_int()`, replaced `get_woocommerce_currency()` with `WC()->get_currency()`.
+
 ### 1.2.13 - December 26, 2026
-
-* Refactor: generate readme.txt and license.txt on the fly during deploy; stop tracking generated files in Git. Simplified to single deploy workflow using tarosky/wp-readme action.
-
-### 1.2.12 - December 26, 2026
 
 * Fix: readme.txt section headers now use `== Section ==` format for Installation, Frequently Asked Questions, Changelog, and Screenshots so WordPress.org renders all plugin tabs correctly. FAQ entries use `= Question =` format.
 

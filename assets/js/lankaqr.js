@@ -1,14 +1,16 @@
 jQuery(document).ready(function ($) {
-    $('#lankaqr-error-btn, #lankaqr-cancel-payment').click(function (e) {
+    'use strict';
+
+    $('#lankaqr-error-btn, #lankaqr-cancel-payment').on('click', function (e) {
         window.onbeforeunload = null;
         window.location.href = lankaqr_params.cancel_url;
         e.preventDefault();
     });
 
-    $('#lankaqr-confirm-payment').click(function (e) {
+    $('#lankaqr-confirm-payment').on('click', function (e) {
         e.preventDefault();
         var tn = $('#lankaqr-transaction-number').val();
-        if ('' == tn || 12 != tn.length) {
+        if ('' === tn || 12 !== tn.length) {
             $('#lankaqr-error-text').show();
             $('#lankaqr-transaction-number').addClass('has-error');
             return true;
@@ -23,24 +25,29 @@ jQuery(document).ready(function ($) {
         $('#lankaqr-transaction-number').removeClass('has-error');
     });
 
+    // Poll order status every 5 seconds
     setInterval(function () {
         $.ajax({
-            type: 'post',
+            type: 'POST',
             url: lankaqr_params.ajax_check_url,
-            datatype: 'JSON',
-            data: {'order_id': lankaqr_params.order_id},
+            dataType: 'JSON',
+            data: { order_id: lankaqr_params.order_id },
             success: function (data) {
-                if (data.status == true) {
+                if (data && data.status === true) {
                     $('#lankaqr-cancel-payment').prop('disabled', true);
                     window.location.href = lankaqr_params.return_url;
                 }
-            }
+            },
+            error: function () {
+                // Silently ignore polling errors
+            },
         });
-    }, 5000);//time in milliseconds
+    }, 5000);
 
-    var distance = lankaqr_params.timeout_duration;;
+    // Countdown timer
+    var distance = lankaqr_params.timeout_duration;
     var x = setInterval(function () {
-        distance = distance - 1000;
+        distance -= 1000;
         var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
         var seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
