@@ -71,7 +71,7 @@ Like **Payment Gateway for LANKAQR on WooCommerce** plugin? Consider leaving a [
 * Active development of this plugin is handled [on GitHub](https://github.com/madurapa/wc-lankaqr-payment-gateway).
 * Feel free to [fork the project on GitHub](https://github.com/madurapa/wc-lankaqr-payment-gateway) and submit your contributions via pull request.
 
-= Installation =
+== Installation ==
 
 1. Visit **Plugins > Add New**.
 1. Search for **Payment Gateway for LANKAQR on WooCommerce** and install it.
@@ -80,7 +80,7 @@ Like **Payment Gateway for LANKAQR on WooCommerce** plugin? Consider leaving a [
 1. After activation go to **WooCommerce > Settings > Payments > LANKAQR**.
 1. Enable options and save changes.
 
-= Frequently Asked Questions =
+== Frequently Asked Questions ==
 
 __Is there any admin interface for this plugin?__
 
@@ -98,7 +98,7 @@ __The plugin isn't working or has a bug?__
 
 Post detailed information about the issue in the [support forum](https://wordpress.org/support/plugin/wc-lankaqr-payment-gateway) or [GitHub](https://github.com/madurapa/wc-lankaqr-payment-gateway/issues)
 
-= Changelog =
+== Changelog ==
 
 = 1.2.10 =
 Release Date: December 26, 2026
