@@ -5,7 +5,7 @@ Contributors: maduka
 Tags: lankaqr, woocommerce, payment, srilanka, lk
 Requires at least: 4.4
 Tested up to: 7.2
-Stable tag: 1.2.10
+Stable tag: 1.2.11
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -99,6 +99,11 @@ __The plugin isn't working or has a bug?__
 Post detailed information about the issue in the [support forum](https://wordpress.org/support/plugin/wc-lankaqr-payment-gateway) or [GitHub](https://github.com/madurapa/wc-lankaqr-payment-gateway/issues)
 
 == Changelog ==
+
+= 1.2.11 =
+Release Date: December 26, 2026
+
+* Fix: readme.txt section headers now use `== Section ==` format for Installation, Frequently Asked Questions, and Changelog so WordPress.org renders the plugin tabs correctly.
 
 = 1.2.10 =
 Release Date: December 26, 2026
