@@ -5,7 +5,7 @@ Contributors: maduka
 Tags: lankaqr, woocommerce, payment, srilanka, lk
 Requires at least: 4.4
 Tested up to: 7.2
-Stable tag: 1.2.11
+Stable tag: 1.2.12
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -82,197 +82,174 @@ Like **Payment Gateway for LANKAQR on WooCommerce** plugin? Consider leaving a [
 
 ## Frequently Asked Questions
 
-__Is there any admin interface for this plugin?__
+= Is there any admin interface for this plugin? =
 
 Yes. You can access this from **WooCommerce > Settings > Payments > LANKAQR**.
 
-__How to use this plugin?__
+= How to use this plugin? =
 
 Go to **WooCommerce > Settings > Payments > LANKAQR**, enable/disable options as per your need and save your changes.
 
-__Is this plugin compatible with any themes?__
+= Is this plugin compatible with any themes? =
 
 Yes, this plugin is compatible with any theme.
 
-__The plugin isn't working or has a bug?__
+= The plugin isn't working or has a bug? =
 
 Post detailed information about the issue in the [support forum](https://wordpress.org/support/plugin/wc-lankaqr-payment-gateway) or [GitHub](https://github.com/madurapa/wc-lankaqr-payment-gateway/issues)
 
+## Screenshots
+
+1. LANKAQR payment gateway option on the WooCommerce checkout page.
+2. LANKAQR payment settings in WooCommerce > Settings > Payments.
+
 ## Changelog
 
-### 1.2.11
-Release Date: December 26, 2026
+### 1.2.12 - December 26, 2026
+
+* Fix: readme.txt section headers now use `== Section ==` format for Installation, Frequently Asked Questions, Changelog, and Screenshots so WordPress.org renders all plugin tabs correctly. FAQ entries use `= Question =` format.
+
+### 1.2.11 - December 26, 2026
 
 * Fix: readme.txt section headers now use `== Section ==` format for Installation, Frequently Asked Questions, and Changelog so WordPress.org renders the plugin tabs correctly.
 
-### 1.2.10
-Release Date: December 26, 2026
+### 1.2.10 - December 26, 2026
 
 * Docs: limited the plugin tags to 5 (WordPress.org rejects more).
 
-### 1.2.9
-Release Date: December 26, 2026
+### 1.2.9 - December 26, 2026
 
 * Docs: restored the only:wp readme metadata block (Stable tag, License, etc.) and shortened the short description, so the generated readme.txt is valid for WordPress.org import.
 
-### 1.2.8
-Release Date: December 26, 2026
+### 1.2.8 - December 26, 2026
 
 * Docs: changelog entries are now listed newest-first (this release carries the corrected ordering of the 1.2.7 entry).
 
-### 1.2.7
-Release Date: December 26, 2026
+### 1.2.7 - December 26, 2026
 
 * Security: capture_payment() no longer marks an unpaid order as paid (paid flag, "Payment has been completed" note and lankaqrwc_after_payment_verify action) based on a client-submitted wc_transaction_id; payment confirmation now only happens via the authenticated push notification
 * Credit: security report and PoC by Restu Zuhur (zuhurrestu@gmail.com)
 
-### 1.2.6
-Release Date: December 26, 2026
+### 1.2.6 - December 26, 2026
 
 * Fixed: Short Description too long (truncated to 150 characters)
 
-### 1.2.5
-Release Date: December 26, 2026
+### 1.2.5 - December 26, 2026
 
 * Tested with the latest WordPress (7.2)
 
-### 1.2.4
-Release Date: December 01, 2020
+### 1.2.4 - December 01, 2020
 
 * Added: Multiple API providers
 
-### 1.2.3 
-Release Date: November 13, 2020
+### 1.2.3 - November 13, 2020
 
 * Fixed: Some CSS & JS issues.
 * Clean ups.
 
-### 1.2.2 
-Release Date: October 22, 2020
+### 1.2.2 - October 22, 2020
 
 * Fixed: Some JS issues.
 
-### 1.2.1 
-Release Date: October 16, 2020
+### 1.2.1 - October 16, 2020
 
 * Added: Merchant forced to add username and password in order to get updates from the notification API
 
-### 1.2.0 
-Release Date: October 10, 2020
+### 1.2.0 - October 10, 2020
 
 * Tweak: Improved the refund process.
 
-### 1.1.9 
-Release Date: September 29, 2020
+### 1.1.9 - September 29, 2020
 
 * Added: Can refund via Woocommerce
 
-### 1.1.8 
-Release Date: September 21, 2020
+### 1.1.8 - September 21, 2020
 
 * Fixed: Some JS issues.
 
-### 1.1.7 
-Release Date: September 13, 2020
+### 1.1.7 - September 13, 2020
 
 * Fixed: LANKAQR ID is not showing as a WooCommerce transaction ID.
 * Fixed: Some CSS & JS issues.
 * Other Improvements.
 
-### 1.1.6 
-Release Date: September 5, 2020
+### 1.1.6 - September 5, 2020
 
 * Added: Option to change payment confirmation message.
 * Added: Some validations.
 
-### 1.1.5 
-Release Date: September 5, 2020
+### 1.1.5 - September 5, 2020
 
 * Tweak: Added some styles on the order payment page to enhance the checkout experience.
 * Tweak: Cancel button will redirect customers to the checkout page.
 
-### 1.1.4 
-Release Date: September 5, 2020
+### 1.1.4 - September 5, 2020
 
 * Tweak: Cart will be automatically cleared if payment is actually completed.
 * Fixed: 404 not found issue and other permaalinks issues.
 * WC Compatibility upto v4.2.
 
-### 1.1.3 
-Release Date: September 5, 2020
+### 1.1.3 - September 5, 2020
 
 * NEW: Added configurable timeout duration via wp-admin
 
-### 1.1.2 
-Release Date: September 5, 2020
+### 1.1.2 - September 5, 2020
 
 * NEW: Added timeout feature where the user redirects to the checkout page if inactive time has exceeded. 
 
-### 1.1.1 
-Release Date: September 5, 2020
+### 1.1.1 - September 5, 2020
 
 * Fixed: Some CSS & JS issues.
 
-### 1.1.0 
-Release Date:  August 27, 2020
+### 1.1.0 - August 27, 2020
 
 * NEW: Can enable, disable debug in setting for better experience.
 * Fixed: Some CSS & JS issues.
 * Fixed: Button text is not working.
 
-### 1.0.9 
-Release Date: August 23, 2020
+### 1.0.9 - August 23, 2020
 
 * NEW: Added automated payment confirmation without user interaction for better UX
 * Fixed: A PHP error.
 * Fixed: Wrong tooltips.
 
-### 1.0.8 
-Release Date: August 17, 2020
+### 1.0.8 - August 17, 2020
 
 * Fixed: Some CSS Errors.
 * Fixed: Some typo.
 
-### 1.0.7 
-Release Date: August 11, 2020
+### 1.0.7 - August 11, 2020
 
 * NEW: added extra email notification with pay link to customers.
 
-### 1.0.6 
-Release Date: August 3, 2020
+### 1.0.6 - August 3, 2020
 
 * NEW: Added languages support
 
-### 1.0.5 
-Release Date: July 22, 2020
+### 1.0.5 - July 22, 2020
 
 * Improved: Order Confirm mechanism.
 * Fixed: Dialog Box issue on Mobile devices.
 
-### 1.0.4 
-Release Date: July 20, 2020
+### 1.0.4 - July 20, 2020
 
 * NEW: Major UI Changes in Payment Confirm Process.
 * Fixed: some bugs
 
-### 1.0.3 
-Release Date: July 7, 2020
+### 1.0.3 - July 7, 2020
 
 * Fixed: Some CSS Errors.
 
-### 1.0.2 
-Release Date: July 5, 2020
+### 1.0.2 - July 5, 2020
 
 * NEW: Can enable/disable test mode for testing
 * Fixed: Some typo.
 
-### 1.0.1 
-Release Date: July 3, 2020
+### 1.0.1 - July 3, 2020
 
 * Fixed: Some CSS Errors.
 * Tested upto WordPress v5.4 and WooCommerce v4.0.
 
-### 1.0.0 
-Release Date: June 30, 2020
+### 1.0.0 - June 30, 2020
 
 * Initial release.
