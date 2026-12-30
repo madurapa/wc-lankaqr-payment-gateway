@@ -5,7 +5,7 @@ Contributors: maduka
 Tags: lankaqr, woocommerce, payment, srilanka, lk
 Requires at least: 4.4
 Tested up to: 7.2
-Stable tag: 1.2.15
+Stable tag: 1.2.16
 Requires PHP: 8.2
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -37,8 +37,14 @@ Like **Payment Gateway for LANKAQR on WooCommerce** plugin? Consider leaving a [
 
 
 ### Fees And Charges (Refer CBSL circulars below)
-* [Circular No. 02 of 2019 Establishment of a National Quick Response Code Standard for Local Payments](https://www.lankaclear.com/assets/images/products/products-and-services/lankaqr/circular-no-02-of-2019-lankaqr.pdf)
-* [Circular No. 02 of 2019 Establishment of a National Quick Response Code Standard for Local Payments - Addendum 1](https://www.lankaclear.com/assets/images/products/products-and-services/lankaqr/circular-no-02-of-2019-lankaqr-addendum-1.pdf)
+* [CBSL Circular No. 02 of 2019](https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/laws/cdg/Payment_and_settlement_systems_circular_no_02_of_2019_e1.pdf)
+* [CBSL Circular No. 02 of 2019 - Addendum 1](https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/laws/cdg/PSD_Addendum_to_Circular_No_02_of_2019_e.pdf)
+* [CBSL Circular No. 02 of 2019 - Addendum 2](https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/laws/cdg/psd_20201127_addendum_2_circular_no_2_of_2019_e.pdf)
+* [CBSL Circular No. 02 of 2019 - Addendum 3](https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/laws/cdg/psd_20210610_addendum_3_circular_no_2_of_2019_e.pdf)
+* [CBSL Circular No. 02 of 2019 - Addendum 4](https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/laws/cdg/psd_20211227_addendum_4_circular_no_2_of_2019_e.pdf)
+* [CBSL Circular No. 02 of 2019 - Addendum 5](https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/laws/cdg/psd_addendum_5_circular_no_02_of_2019_e.pdf)
+* [CBSL Circular No. 02 of 2026 - Addendum 1](https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/laws/cdg/psd_20260617_addendum_1_circular_no_2_of_2026_e.pdf)
+
 
 ### Supported Banks or Finance companies
 * Bank of Ceylon - Not Yet
@@ -105,9 +111,11 @@ Post detailed information about the issue in the [support forum](https://wordpre
 
 ## Changelog
 
-### 1.2.15 - December 26, 2026
+### 1.2.16 - December 30, 2026
 
-* Fix: readme.txt Stable tag now correctly points to 1.2.15 so WordPress.org displays the latest version.
+* Chore: routine dependency and compatibility check; no functional changes.
+
+### 1.2.15 - December 26, 2026
 
 ### 1.2.14 - December 26, 2026
 
